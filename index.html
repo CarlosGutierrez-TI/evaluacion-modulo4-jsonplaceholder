@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evaluación Final Módulo 4 - Gestor de Usuarios</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <p class="eyebrow">Evaluación Final · Módulo 4</p>
+    <h1>Gestor de Usuarios <span>JSONPlaceholder</span></h1>
+    <p class="subtitle">
+      Clase JavaScript que consume <code>https://jsonplaceholder.typicode.com/users</code>
+      mediante <code>XMLHttpRequest</code>. Abre la consola del navegador (F12) para ver
+      todos los resultados detallados.
+    </p>
+    <span id="statusPill" class="status-pill">Cargando datos...</span>
+  </header>
+
+  <main>
+    <section class="controls">
+      <button id="btnListar" class="btn">1. Listar nombres de todos los usuarios</button>
+      <button id="btnBasica" class="btn">2. Info básica por nombre (prompt)</button>
+      <button id="btnDireccion" class="btn">3. Dirección por nombre (prompt)</button>
+      <button id="btnAvanzada" class="btn">4. Info avanzada por nombre (prompt)</button>
+      <button id="btnCompanias" class="btn">5. Listar compañías + catchphrase</button>
+      <button id="btnOrdenados" class="btn">6. Nombres ordenados alfabéticamente</button>
+    </section>
+
+    <section class="panel">
+      <h2>Salida en pantalla</h2>
+      <p class="hint">(La misma información también se imprime en la consola con <code>console.log</code>)</p>
+      <pre id="salida">Presiona un botón para comenzar...</pre>
+    </section>
+  </main>
+
+  <footer>
+    <p>Datos obtenidos desde <a href="https://jsonplaceholder.typicode.com/users" target="_blank" rel="noopener">JSONPlaceholder API</a>.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
